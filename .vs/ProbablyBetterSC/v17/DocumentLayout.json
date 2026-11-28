@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\lochelperpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:lochelperpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\probablybettersc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:probablybettersc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProbablyBetterSC.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\ProbablyBetterSC.cs",
+              "RelativeDocumentMoniker": "ProbablyBetterSC.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\ProbablyBetterSC.cs",
+              "RelativeToolTip": "ProbablyBetterSC.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowDIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T02:37:35.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LocHelperPatch.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\LocHelperPatch.cs",
+              "RelativeDocumentMoniker": "LocHelperPatch.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\LocHelperPatch.cs",
+              "RelativeToolTip": "LocHelperPatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T02:38:12.363Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>probably_better_simplified_chinese</ID>
+  <Name>也许是更好的简中</Name>
+  <Author>AmCnLin</Author>
+  <ModVersion>1.0</ModVersion>
+  <Description>重置部分简中翻译，尽量在保持英文原文意思的同时让简中玩家体验更佳。</Description>
+  <GameVersions>
+    <Version>1.0.0</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>ProbablyBetterSC.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

@@ -1,0 +1,6 @@
+新增翻译/Added Translations: 
+
+翻译修改/Modified Translations: 
+[Dialogue|dialog_minor_annoyed_eng_2] -得 +都得 
+
+基于本模组的翻译修改/Modified Translations (Within this Mod): 

@@ -1,0 +1,86 @@
+新增翻译/Added Translations:
+[Dialogue|dialog_loan_shark_collect_player_payoff] [还清贷款（{0}信用点）]
+[Interactable|door_agoraphobia] 广场恐惧症让你不敢离开店铺！
+[Item|item_sign_out_of_stock_name] 售罄灯牌
+[Item|item_sign_out_of_stock_desc] 经设置后可以阻止特定顾客到访。必须在卷帘门开启前放入展示柜才可生效。某些特殊顾客会忽略此灯牌。
+[Item|item_makeshift_reactor_desc_points] 完好度高于{0}时，可为店铺供电。每晚都会损失完好度，降至0时会爆炸。废金属可恢复{1}点完好度。垃圾可恢复{2}点完好度，但会使完好度上限降低{3}点。使用普通电子元件可以获得1点升级点数：激活后可用于升级。每晚获得储能，会优先为电流转换器供电。使用能量电池可以提升储能上限。
+[MainMenu|beta_notice_title] Beta测试分支
+[MainMenu|beta_notice_body] 你正在游玩本游戏的Beta测试版本之一。部分文本的译文可能会缺失，或者由非正式译文代替。
+注：简体中文的临时译文由《也许更好的简中》模组提供，感谢你使用本模组！
+[Mechanic|handler_btn_cancel] 取消进程
+[Mechanic|mech_machine_cancel_confirm] 你确定你想取消进程吗？
+[Mechanic|mech_printer_cancel_confirm] 你确定你想取消进程吗？本次打印使用的材料将不会被归还。
+[Mechanic|mech_reactor_points] 升级点数：{0}
+[Mechanic|mech_reactor_unlock_rule] 与其连接的节点完全升级后，下一个节点即可解锁。
+[Mechanic|mech_reactor_node_integrity] 完整度{0}
+[Mechanic|mech_reactor_node_integrity_desc] 每升一级，每晚损耗的完整度将减少{0}点。
+[Mechanic|mech_reactor_node_charge] 充能{0}
+[Mechanic|mech_reactor_node_charge_desc] 每晚为相邻的电池和机器提供的能源将增加{0}点。
+[Mechanic|mech_reactor_node_junk] 垃圾修复
+[Mechanic|mech_reactor_node_junk_desc] 每升一级，使用垃圾修复所降低的完整度上限将减少{0}点。
+[Mechanic|mech_reactor_tooltip_junk_loss] 使用垃圾修复所损耗的完整度上限：{0}
+[Mechanic|mech_reactor_node_power] 工业能源
+[Mechanic|mech_reactor_node_power_desc] 充能器和能量阵列的充能速度将提高{0}%。
+[Mechanic|mech_reactor_node_generation] 发电{0}
+[Mechanic|mech_reactor_node_generation_desc] 每升一级，每晚获得的储能将增减{0}千焦。
+[Mechanic|mech_reactor_tooltip_energy] 储能：{0}/{1}千焦
+[Mechanic|mech_reactor_tooltip_generation] 每晚获得储能：{0}千焦
+[Mechanic|mech_nightlog_reactor_converter_supply] 你的反应堆为电流转换器提供了{0}千焦能量。
+[Mechanic|mech_nightlog_burglary_grace_over] 窃贼最后一次放过了你的店铺：保护期已结束。
+[UI|ui_mods_enable_refused_capability] {0}声明模组已经无法使用的功能：
+{1}
+
+模组作者需要更新该模组。详情请使用控制台查看（mod-scan）
+[UI|ui_mods_issue_deprecated_capability] 使用下个游戏版本会停用的功能（{0}）。模组作者需要更新该模组。
+[UI|ui_mods_cap_threads] 持续在后台运行，无论是否在游戏内停用该模组
+[UI|ui_mods_cap_window] 在你的显示器上移动游戏窗口，或更变游戏窗口大小
+[UI|ui_mods_note_stopped_console] 模组试图通过代码在控制台执行开发者命令。此行为是被绝对禁止的
+[UI|ui_nego_row_pinned] 固定
+[UI|ui_nego_pinned] 被固定的物品不会被出售。解除固定以查看报价。
+[UI|ui_out_of_stock_sign_none] 你的店铺暂时没有吸引任何退休商人。
+[UI|ui_out_of_stock_sign_visits] 来访：{0}
+[UI|ui_out_of_stock_sign_scav_general] 拾荒者
+[UI|ui_out_of_stock_sign_barter] 以物议物者
+[UI|ui_out_of_stock_sign_inspectable_seller] 可检查商品卖家
+[UI|ui_out_of_stock_sign_visits_random] 来访：随机
+[UI|ui_out_of_stock_sign_food_buyers] 食物买家
+[UI|ui_out_of_stock_sign_weapon_buyers] 武器买家
+[UI|ui_out_of_stock_sign_household_buyers] 日用品买家
+[UI|ui_out_of_stock_sign_section_merchants] 退休商人：
+[UI|ui_out_of_stock_sign_section_buyers] 买家：
+[UI|ui_out_of_stock_sign_section_sellers] 卖家：
+[UI|ui_out_of_stock_sign_section_special] 特殊：
+[UI|ui_out_of_stock_sign_bulk_food_seller] 食物拾荒者
+[UI|ui_out_of_stock_sign_water_sellers] 水卖家
+[UI|ui_out_of_stock_sign_material_sellers] 材料卖家
+[UI|ui_out_of_stock_sign_medical_sellers] 医疗品卖家
+[UI|ui_mods_prompt_uploader_checking] 正在检查上传该模组的Steam账号……
+[UI|ui_mods_prompt_uploader_private] 上传该模组的Steam账号为私密账号
+[UI|ui_mods_prompt_uploader_created] 上传该模组的Steam账号创立为{0}（{1}）
+[UI|ui_mods_prompt_uploader_unknown] 无法检查上传该模组的Steam账号
+[UI|ui_mods_prompt_ago_today] 今天
+[UI|ui_out_of_stock_sign_section_items] 可检查商品：
+[UI|ui_out_of_stock_sign_section_items_tooltip] 被禁用的物品不会再被随机卖家出售。只出售该物品的卖家将不会再出现。
+
+翻译修改/Modified Translations:
+[Dialogue|dialog_georgio_intro2_1] [+再度向] [+问] [-啊，我又来了]
+[Dialogue|dialog_georgio2_2] [海->诲] [威->微]
+[Dialogue|dialog_georgio3_done_2] [财富->宝藏]
+[Dialogue|dialog_lun_duty_blackinjector_no2] [有->是]
+[Dialogue|dialog_eleanor2_9] [底层->有]
+[Dialogue|dialog_sec_wanted_intro_3] [-程序]
+[Dialogue|dialog_sec_wanted_intro_10] [才->再]
+[Dialogue|dialog_deal_done_2] [-我要的] [-是] [个->么多了]
+[Dialogue|dialog_deal_done_9] [很快回来->近期会再次光顾的]
+[Dialogue|dialog_util_after_sell] [-事]
+[Item|item_toilet_paper_flavor] [+厕] [-也已然]
+[Item|item_neuroactive_perfume_desc] [-收益] [提升->获得] [+的价格增幅或优惠]
+[Item|item_neuroactive_perfume_flavor] [脱胎于->为] [-创伤] [究->制的香水] [-来] [+，可以被用于缓解失去亲人的痛苦] [喷->使用] [能换->所带]
+[Item|item_pheromone_perfume_desc] [-收益] [提升->获得] [+的价格增幅或优惠]
+[MainMenu|mods] [+（模组）]
+[Mechanic|mech_current_converter_rate] [kJ->千焦]
+[Mechanic|mech_hypertech_cell_output] [kJ->千焦]
+[Mechanic|mech_hypertech_cell_upgrade] [kJ->千焦]
+[Mechanic|mech_hypertech_cell_connected] [kJ->千焦]
+[Mechanic|mech_turbo_hypertech_speed] [kJ->千焦]
+[PhoneDialogue|odin_yes] [讲->是的]

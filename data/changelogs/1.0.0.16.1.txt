@@ -1,0 +1,145 @@
+新增翻译/Added Translations: 
+[PerkTable|perk_agoraphobia_desc] 你将不能在夜晚离开店铺，前往夜间开放的地点
+
+翻译修改/Modified Translations: 
+[Dialogue|dialog_georgio_intro_4] -算 -走 +气不错 +他 新发现->近淘到的好东西 
+[Dialogue|dialog_georgio2_4] 看在咱俩交->给朋友你一个友 -的份上，给你个优惠 
+[Dialogue|dialog_georgio4_7] +怎么样？ -就说 吧，给句痛快话。->？ 
+[Dialogue|dialog_georgio_loan_accept_small_2] 着这个->去吧 +用不到这个 -用不上它 
+[Dialogue|dialog_lun_inspect_drugs_1] 要是查获->我找到 +一些 ，->。 
+[Dialogue|dialog_lun_inspect_drugs_2] 发什么牢骚->别抱怨了 +我 
+[Dialogue|dialog_lun_inspect_arrest_sec_2] 应该在坐办公室才对->目前被分派的工作明明是文书 
+[Dialogue|dialog_eleanor_intro_1] 你们->在 层->城 管->， 叫“->都能算 -” 
+[Dialogue|dialog_eleanor_intro_2] 绝了->真“可爱” +也许 于->你们这些 世->市 井底之蛙而言->人 大概还算凑合->这种地方就够用了 
+[Dialogue|dialog_eleanor_intro_3] -，在我能回到上层区之前 +我暂时还回不去上层区。 
+[Dialogue|dialog_eleanor_intro_5] -以挪用公款的罪名 ，而->。 +经营的水培农场 -经营着 水培农场的人->！他们居然说她贪污 
+[Dialogue|dialog_eleanor3_5] +把事情都 -一切 -， 
+[Dialogue|dialog_eleanor5_10] 有着真正->是个极富凝聚力 社区精神。->地方 
+[Dialogue|dialog_serpico1_3] 在下层区->是 +的下层区人 
+[Dialogue|dialog_serpico1_5] -当然，现在 +确实 
+[Dialogue|dialog_serpico3_7] 刚刚收到->他们 叫->我了 
+[Dialogue|dialog_serpico4_6] +了 
+[Dialogue|dialog_serpico5_8] -我们 +是 -征集线索 
+[Dialogue|dialog_nellis1_5] -没错 *货真价实的*->没错，就是那位 
+[Dialogue|dialog_nellis1_7] 个->小 -破烂烂的老旧 就由我来->的 +就是我全权负责的 
+[Dialogue|dialog_nellis2_3] +我 的辅助->弄完维 -命维持 搞定了几轮->的 -。 
+[Dialogue|dialog_nellis2_4] +等 听到这个消息->知道了，他 会很->挺 +的 
+[Dialogue|dialog_nellis2_5] 底层->这下面 -。 
+[Dialogue|dialog_nellis2_6] 认为->觉得 +那帮人 
+[Dialogue|dialog_nellis2_7] -真的是在竭尽全力 +可一点也不容易啊 
+[Dialogue|dialog_nellis2_10] 底层这些人->他们 
+[Dialogue|dialog_nellis4_5] -你敢信吗？ 的->那些破 +， 
+[Dialogue|dialog_nellis4_7] 吃的喝->好 好让->再来点酒水，这样 +才能早点 抛在脑后->忘掉 
+[Dialogue|dialog_cheng_intro_6] +那些 ，还有->和 
+[Dialogue|dialog_cheng_ref_6] 还是在->给 +的人 
+[Dialogue|dialog_cheng2_4] 大概跟->和 一样吧->挺像的，呵呵 
+[Dialogue|dialog_cheng2_6] 以后->我 +应 再由我来->自己 它了->那东西的 
+[Dialogue|dialog_wanted5morning_4] 友好->礼貌呢 
+[Dialogue|dialog_cartel_intro_2] 会成为我们行动的绝佳->，用来 护->人耳目再合适不过了 
+[Dialogue|dialog_cartel_intro_3] 也->你 
+[Dialogue|dialog_cartel_checkin_unreliable_1] +之前 东西怎么了->呢 
+[Dialogue|dialog_cartel_weekly_no_dust_1] +梦尘呢？ 梦尘在哪儿？->！ 
+[Dialogue|dialog_cartel_weekly_no_dust_2] +我们给你提供了 东西我们全都提供了->一切资源 
+[Dialogue|dialog_cartel_exit1_1] 好->行 -看来 干得->的表现还是 +的 
+[Dialogue|dialog_cartel_exit3_1] 好->行 -看来 干得->的表现还是 +的 
+[Dialogue|dialog_cartel_exit4_1] 好->行 -看来 干得->的表现还是 +的 
+[Dialogue|dialog_cartel_soldier_1] 嘿，伙计->喂 人，对->家伙是 
+[Dialogue|dialog_panic_buyer_offer_1] 花不了->没 +可花 但能->只要是我 多少->得起的 买多少->行 
+[Dialogue|dialog_panic_buyer_offer_2] 但会在->只要是 尽量多买->的我都要了 
+[Dialogue|dialog_panic_buyer_offer_4] 多少都->那怕只 帮上忙，真的->买到一点也好 
+[Dialogue|dialog_generic_water_buyer_1] 的口->嘴里 
+[Dialogue|dialog_farmer_seed_1] +这都 -类的种 
+[Dialogue|dialog_panicked_shop_deal_3] 或者->、 我就拿->是 +吧 
+[Dialogue|dialog_clinic_volunteer_3] 我->你 相信你会->保证 交给有->东西送到真正 +手里 
+[Dialogue|dialog_janitor_intro_5] 允许->能 +自己 
+[Dialogue|dialog_janitor_ue_6] ……->—— ……->—— 
+[Dialogue|dialog_janitor_ue_7] ……再然后->——等到早上 -在早晨留 +留下 回报->东西作为交换 
+[Dialogue|dialog_janitor_ue_8] 上面要的东西->其中一些项目 
+[Dialogue|dialog_janitor_ue_fence_2] 是->可以使用 -的一部分 
+[Dialogue|dialog_janitor_ue_fence_6] 再然后->等到早上 -在早晨留 +留下 回报->东西作为交换 
+[Dialogue|dialog_insurance_4] 街->扇 
+[Dialogue|dialog_insurance_5] 放在整个->以 ，这里也->的标准来 -不上安全 
+[Dialogue|dialog_marketplace_intro_8] 助时->忙的话，你 
+[Dialogue|dialog_sec_wanted_intro_9] +之后交给 会处理剩下的事情->就好 
+[Dialogue|dialog_sec_wanted_intro_12] -愿 一切->当班平 -全 
+[Dialogue|dialog_sec_wanted_intro2_7] +的 -的 
+[Dialogue|dialog_sec_wanted_intro2_8] 一切->当班平 -全 
+[Dialogue|dialog_story_scrap_seller_1] +呀 成吨的->一大堆 
+[Dialogue|dialog_story_scrap_seller_3] +假 -果 买下->要 -它们 
+[Dialogue|dialog_appraisal_board2_join_4] -跟你 +你这边的情况 
+[Dialogue|dialog_loan_clerk_early_8] 前提是->等 再多攒些钱，用来->的现金够 +了我再回来 
+[Dialogue|dialog_inventor_intro_4] 直到->可惜 +后来 
+[Dialogue|dialog_inventor_intro_7] 工作->运行 
+[Dialogue|dialog_inventor_accept_3] ，->要是 +， 
+[Dialogue|dialog_inventor_module_3] -它 高->升 
+[Dialogue|dialog_minor_nurse1_4] 便宜33%->给你六七折 
+[Dialogue|dialog_minor_scav_haul_9] 便宜25%->给你七五折 
+[Dialogue|dialog_minor_patrol_2] +或者 -也行 
+[Dialogue|dialog_minor_salvage_pilot_1] 结束一趟->回来，在 边的->围 回来->了一趟 
+[Dialogue|dialog_minor_salvage_pilot_3] 投资->买下 ，->真 +的 决定->投资 
+[Dialogue|dialog_minor_sick_lowers_6] +的 -口 
+[Dialogue|dialog_minor_sick_lowers_8] -根本照顾不过来 的人->单靠他们根本就不够 
+[Dialogue|dialog_minor_elder_7] +基本 -有 活路->生计 
+[Dialogue|dialog_minor_lover_7] +去 -个 +太冒险了， 得冒险->当 
+[Dialogue|dialog_minor_farmer_3] -这些 别->没 
+[Dialogue|dialog_minor_farmer_4] 改->培养 
+[Dialogue|dialog_minor_lottery_4] -是早些时间 的->了有一阵了 
+[Dialogue|dialog_minor_lottery_5] +来 +， 
+[Dialogue|dialog_minor_conspiracy_4] +观察我们，为 他->它 -之前，正在拿我们 研究呢->准备 
+[Dialogue|dialog_minor_conspiracy_5] +要不然怎么会那么巧， 他->它 +都 这->那 -，恰恰给了他们可乘之机啊 
+[Dialogue|dialog_rev_quartermaster_3] +被 
+[Dialogue|dialog_util_shutter_3] -是 点素质->礼貌 
+[Dialogue|dialog_util_shutter_4] 哎哎->喂 +这是 嘛呢你->什么 
+[Dialogue|dialog_mentor_intro_5] 不想让->觉得 忘->最好 +住 
+[Dialogue|dialog_mentor_intro_6] -点 
+[Dialogue|dialog_sec_inspect_grace_2] +起 +在 +些 +脉 
+[Dialogue|dialog_sec_surplus_3] 全部->整批 便宜15%->给你八五折 
+[Dialogue|dialog_tourist_greet_1] -我 喜欢->赞 
+[Dialogue|dialog_tourist_greet_3] 我正好想四处探索一下->在这逛逛也不错 
+[Dialogue|dialog_tourist_greet_6] 在->刷到过这种地方的 -里看过这样的地方 可->但是 来到->站在 里->？这氛围 觉完全->就是 
+[Dialogue|dialog_tourist_deal_2] +这 
+[Dialogue|dialog_tourist_weapon_greet_1] 里->地方 -疯 +野 
+[Dialogue|dialog_criminal_merc_1] 需要为->打算干 活->的，得好好 
+[Dialogue|dialog_biz_permit_bribe_success_2] 再见->我走了 
+[Dialogue|dialog_junker_2] +你 便宜15%->八五折 
+[Dialogue|dialog_merchant_5] +而 不包含->没有 
+[Dialogue|dialog_scav_greet_2] 走->跑 -路 
+[Dialogue|dialog_scav_greet_5] -没有 。->吗？ 
+[Dialogue|dialog_loan_shark_collect_gameover_5] +好你的 +， +吧 
+[Dialogue|dialog_sec_req_officer_3] 欢迎->乐意接受 
+[Dialogue|sec_shoot_bad_grace_0] +起 +在上头 位高权重的靠山->些人脉 
+[Dialogue|dialog_wild_upgrade_reminder_3] 好->情 
+[Dialogue|chem_client_lower_price] +的 
+[Dialogue|chem_cut_client] +的 
+[Dialogue|chem_client_didnt_know] +的 
+[Dialogue|dialog_wanted8_return_3] 抓错人了->不是我 
+[Dialogue|dialog_wanted8_return_4] 杂货->食品 
+[Dialogue|dialog_wanted2_warning_2] 得有人为它付出代价->是不会缺买家的 
+[Dialogue|dialog_wanted2_arrest_client] +能一直 得住->着 多->。不会很 +的 +我 -回 找->拿 
+[Dialogue|dialog_sawyer_butcher_4] +等 
+[Dialogue|dialog_wanted1_return_2] 剩->多 
+[Dialogue|dialog_lou_box_drop_2] 那张->的 +色 
+[Dialogue|dialog_lou_box_peeked_1] 看过->打开 里面->看过 
+[Dialogue|dialog_georgio_serpico_food_favor_1] +为了 那边这么看重你->之友 不用多说->当然 
+[Dialogue|dialog_eleanor_bail_1] 跟->我们有事和 说一下->谈谈。是关于 +叫 +的 
+[Dialogue|dialog_eleanor_freed_3] 把->看到 +被 进牢里->起来 
+[Dialogue|dialog_georgio_serpico_food_unable_3] 怕->觉得 下去->了几天 
+[Dialogue|dialog_georgio_serpico_food_accept_1] +饱餐一顿了，他能 像->和 。->好！ 
+[Dialogue|sec_shoot_serpico_4] 私下->我悄悄和你 一句？->， 
+[Dialogue|sec_shoot_serpico_5] -记录 +你会得到 归你->的 
+[Dialogue|sec_shoot_li_4] +你会得到 归你->的 +了 
+[Dialogue|sec_shoot_wanted_3] 睡->感到良心 着觉->安 +你会得到 归你->的 
+[Dialogue|dialog_wanted2_shot_1] +呃 
+[Dialogue|dialog_lou_operative_fail_4] 从今往->日 盯着->关注 
+[Item|item_genetic_scanner_desc] 动->生 
+[NewGame|water_merchant_gear2] 存储空间->设备 
+[PhoneDialogue|ashish_intro3] 少->不 明白吗->知道吧 
+[PhoneDialogue|ashish_intro4] 按时->就给你 不扯有的没的->简单省事 
+[PhoneDialogue|ashish_intro6] +这份 +在 请客->头上 
+[PhoneDialogue|dale_intro5] +等 -一 
+[PhoneDialogue|dale_intro6] 安排快递员->有人上门 
+[PhoneDialogue|dale_intro7] 别再联系->不要找 +跟进 
+
+基于本模组的翻译修改/Modified Translations (Within this Mod): 
+[Dialogue|dialog_deal_done_9] 再次光顾->回来 
+[UI|ui_mods_prompt_uploader_created] 为->于 
