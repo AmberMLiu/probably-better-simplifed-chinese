@@ -26,6 +26,6 @@ This repo only reserves the source code of the mod and my re-translated text, no
 
 # 改动说明 / Changelogs
 
-各版本的翻译改动可在[changelogs](./changelogs/)目录下查看。
+各版本的翻译改动可在[data/changelogs](./data/changelogs/)目录下查看。
 
-The translation addition/modification history of each version can be viewed in the [changelogs](./changelogs/) folder.
+The translation addition/modification history of each version can be viewed in the [data/changelogs](./data/changelogs/) folder.
