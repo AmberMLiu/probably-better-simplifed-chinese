@@ -3,11 +3,11 @@ import difflib
 import json
 import os
 
-CSV_FOLDER = "csv"
-OLD_FILE = "translations_old.json"
-OUTPUT_FILE = "translations.json"
+CSV_FOLDER = "data/csv"
+OLD_FILE = "data/translations_old.json"
+OUTPUT_FILE = "data/translations.json"
 OUTPUT_FILE2 = "c:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Mods\\ProbablyBetterSC\\data\\translations.json"
-LOG_FILE = "changelogs/1.0.0.16.2.txt"
+LOG_FILE = "data/changelogs/1.0.0.16.2.txt"
 
 with open(OLD_FILE, "r", encoding="utf-8") as file:
     old_dump = json.load(file)

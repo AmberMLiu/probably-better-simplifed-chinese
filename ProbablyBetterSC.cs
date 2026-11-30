@@ -89,5 +89,17 @@ namespace ProbablyBetterSC
                 IsReady = true;
             }
         }
+
+        public static string TranslateCustom(string text)
+        {
+            if (translations.ContainsKey("ProbablyBetterSC")) {
+                if (translations["ProbablyBetterSC"].ContainsKey(text))
+                {
+                    return translations["ProbablyBetterSC"][text];
+                }
+            }
+
+            return text;
+        }
     }
 }

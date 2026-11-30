@@ -1,6 +1,36 @@
 新增翻译/Added Translations: 
+[Mechanic|mech_power_disposable] 一次性：无法充电
+[ProbablyBetterSC|Nutrifruit] 营养果
+[ProbablyBetterSC|Kotton] 韧棉
+[ProbablyBetterSC|Dream Cap] 梦帽菇
+[ProbablyBetterSC|Coffee] 咖啡豆
+[ProbablyBetterSC|Fillerweed] 填料草
+[ProbablyBetterSC|Hydroreed] 水培芦苇
+[ProbablyBetterSC|Bloomberry] 荧光莓
 
 翻译修改/Modified Translations: 
+[Dialogue|dialog_georgio_loan_1] 物归原主->你在啊 
+[Dialogue|dialog_lun_visit_right_item] 算你识相->这个不错 
 [Dialogue|dialog_minor_annoyed_eng_2] -得 +都得 
+[Dialogue|dialog_flexi_buyer_1] 跟->请问 -打听点东西 
+[Dialogue|dialog_barter_accept] +这个就 -，就这样吧 
+[Item|item_glock_receiver_name] -。 
+[Item|item_printer_chip_makeshift_rds_name] -x{0}  +×{0} 
+[Item|item_printer_chip_makeshift_toy_laser_name] -x{0}  +×{0} 
+[Item|item_printer_chip_small_bottle_name] -x{0}  +×{0} 
+[Item|item_printer_chip_rds_name] -x{0}  +×{0} 
+[Item|item_printer_chip_laser_sight_name] -x{0}  +×{0} 
+[Item|item_printer_chip_silencer_name] x->消音器× - 消音器 
+[Item|item_printer_chip_22_mag_name] -x{0}  +×{0} 
+[Item|item_printer_chip_22_mag_ext_name] -x{0}  +×{0} 
+[Item|item_printer_chip_22_mag_high_name] -x{0}  +×{0} 
+[Item|item_printer_chip_10_mag_name] -x{0}  +×{0} 
+[Item|item_printer_chip_10_mag_ext_name] -x{0}  +×{0} 
+[Item|item_printer_chip_10_mag_high_name] -x{0}  +×{0} 
+[Item|item_portable_water_purifier_flavor] 抛弃式->一次性 
+[Mechanic|mech_dna_disk_name_uses] 
+[UI|book_water_s5_a3_body] +有些 -通常 -优质水或 
+[UI|lottery_match2] 匹配数：->中 /6->个号码 
 
 基于本模组的翻译修改/Modified Translations (Within this Mod): 
+[Dialogue|dialog_deal_done_9] 近期->以后还 -回 的->这 

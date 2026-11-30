@@ -4,6 +4,7 @@
 /uploader/
 
 /data/csv/*
+!/data/csv/ProbablyBetterSC.csv
 /data/dump/*
 /data/last_modded_csv/*
 /data/dump.json

@@ -3,8 +3,8 @@ import re
 import json
 
 dump = {}
-for fileName in os.listdir("dump"):
-    with open("dump/" + fileName, "r", encoding="utf-8") as file:
+for fileName in os.listdir("data/dump"):
+    with open("data/dump/" + fileName, "r", encoding="utf-8") as file:
         js = json.load(file)
 
     if re.fullmatch(".*Shared Data.*", fileName):
@@ -29,5 +29,5 @@ for fileName in os.listdir("dump"):
 
         
 
-with open("dump.json", "w", encoding="utf-8") as file:
+with open("data/dump.json", "w", encoding="utf-8") as file:
     json.dump(dump, file, indent=2, ensure_ascii=False)

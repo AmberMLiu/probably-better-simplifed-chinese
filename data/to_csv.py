@@ -3,14 +3,14 @@ import json
 import csv
 import os
 
-with open("dump.json", "r", encoding="utf-8") as f:
+with open("data/dump.json", "r", encoding="utf-8") as f:
     js = json.load(f)
 
 for tableName in js:
     data = js[tableName]
     existing_rows = []
     existing_entries = []
-    fileName = "csv/" + tableName + ".csv"
+    fileName = "data/csv/" + tableName + ".csv"
     if os.path.exists(fileName) and os.path.getsize(fileName) > 0:
         with open(fileName, "r", encoding="utf-8-sig", newline="") as f:
             reader = csv.DictReader(f)
@@ -65,7 +65,7 @@ for tableName in js:
         writer.writerows(all_rows)
 
     if (len(modified_entries) > 0):
-        with open("last_modded_csv/" + tableName + ".csv", "w", encoding="utf-8-sig", newline="") as f:
+        with open("data/last_modded_csv/" + tableName + ".csv", "w", encoding="utf-8-sig", newline="") as f:
             writer = csv.writer(f)
             
             writer.writerow(["m_Key", "en", "zh", "zh_new"])
