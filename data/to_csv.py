@@ -32,17 +32,18 @@ for tableName in js:
         m_key = entry.get("m_Key", "")
         en = entry.get("en", "")
         zh = entry.get("zh", "") or ""
-        zh_new = entry.get("zh_new") or ""
 
         if m_key not in existing_entries:
-            new_entries.append([m_key, en, zh, zh_new])
-            existing_entries.add(m_key)
+            new_entries.append([m_key, en, zh, ""])
+            existing_entries.append(m_key)
         else:
             modified = False
             i = existing_entries.index(m_key)
             entry = existing_rows[i]
             old_en = en
             old_zh = zh
+            old_zh_new = entry[3]
+
             if entry[1] != en:
                 entry[1] = en
                 modified = True
@@ -52,7 +53,8 @@ for tableName in js:
                 modified = True
 
             if modified:
-                modified_entries.append([m_key, old_en, old_zh, zh_new])
+                modified_entries.append([m_key, old_en, old_zh, old_zh_new])
+                modified_entries.append([m_key, en, zh, ""])
 
     # Combine old and new entries
     all_rows = existing_rows + new_entries
@@ -73,5 +75,5 @@ for tableName in js:
 
     print(f"[{tableName}] Existing entries preserved in: {len(existing_rows)}")
     print(f"[{tableName}] New entries added: {len(new_entries)}")
-    print(f"[{tableName}] Modified entries: {len(modified_entries)}")
+    print(f"[{tableName}] Modified entries: {(len(modified_entries) // 2)}")
     print(f"[{tableName}] Total entries: {len(all_rows)}")

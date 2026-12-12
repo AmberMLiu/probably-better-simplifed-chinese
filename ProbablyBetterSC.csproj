@@ -16,6 +16,9 @@
     <Reference Include="Unity.Localization">
       <HintPath>..\..\Probably Stolen_Data\Managed\Unity.Localization.dll</HintPath>
     </Reference>
+    <Reference Include="Unity.ResourceManager">
+      <HintPath>..\..\Probably Stolen_Data\Managed\Unity.ResourceManager.dll</HintPath>
+    </Reference>
     <Reference Include="UnityEngine">
       <HintPath>..\..\Probably Stolen_Data\Managed\UnityEngine.dll</HintPath>
       <Private>false</Private>

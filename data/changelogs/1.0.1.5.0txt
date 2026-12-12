@@ -1,0 +1,123 @@
+新增翻译/Added Translations: 
+
+翻译修改/Modified Translations: 
+[Dialogue|dialog_cartel_sec_no_report_response] 当班->今天 +无事 
+[Dialogue|dialog_sec_revoke_3] 当班->今天 +无事 
+[Dialogue|dialog_sec_inspect_seizure_3] 当班->今天 +无事 
+[Dialogue|dialog_gun_order_req_best_goods] 拿->把 +这 +拿出 
+[Dialogue|dialog_gun_order_item_reward_pick] 这把->它了 
+[Item|item_age_well_desc] 葡萄酒->果酿 
+[Item|item_age_well_instruction_flavor] 葡萄酒->果酿 
+[Item|item_wine_bottle_desc] 葡萄酒->果酿 
+[Item|item_fridge_desc] 葡萄酒->果酿 
+[Item|item_printer_chip_empty_beer_bottle_name] -x{0}  +×{0} 
+[Item|item_printer_chip_wine_bottle_name] x->果酿瓶× - 果酿瓶 
+[Item|item_casing_box_22_name] -22SR黄铜弹壳 
+[Item|item_printer_chip_projectile_22_nl_name] -x{0}  +  +×{0} 
+[Item|item_printer_chip_projectile_10_nl_name] -x{0}  +×{0} 
+[Item|item_printer_chip_projectile_22_name] -x{0}  +  +×{0} 
+[Item|item_printer_chip_projectile_10_name] -x{0}  +×{0} 
+[Item|item_printer_chip_projectile_22_ap_name] +  +×{0} 
+[Item|item_printer_chip_projectile_10_ap_name] +×{0} 
+[Item|item_printer_chip_casing_22_name] -x{0}  +  +×{0} 
+[Item|item_printer_chip_casing_10_name] -x{0}  +×{0} 
+[Item|item_shotgun_ammo_name] +弹药 
+[Item|item_printer_chip_projectile_12_nl_name] -x{0}  +×{0} 
+[Item|item_printer_chip_projectile_12_name] -x{0}  +×{0} 
+[Item|item_printer_chip_projectile_12_ap_name] 
+[Item|item_printer_chip_casing_12_name] -x{0}  +×{0} 
+[Item|item_printer_chip_primer_name] x->底火× - 底火 
+[Item|item_printer_chip_double_barrel_stock_name] -x{0}  +×{0} 
+[Item|item_printer_chip_double_barrel_pistol_grip_name] -x{0}  +×{0} 
+[Item|item_printer_chip_grip_express_name] -x{0}个 +×{0} 
+[Item|item_printer_chip_scope_compact_name] -x{0}  +×{0} 
+[Item|item_printer_chip_barrel_name] -x{0}  +×{0} 
+[Item|item_printer_chip_scope_variable_name] -x{0}  +×{0} 
+[Item|item_printer_chip_sight_ar_reflex_name] -x{0}个 +×{0} 
+[Item|item_printer_chip_double_barrel_shotgun_name] -双管霰弹枪 +（双管霰弹枪） 
+[Item|item_printer_chip_stinger_smg_frame_name] +3D打印机芯片（ 3D打印机芯片->） 
+[Item|item_printer_chip_decker_smg_frame_name] +3D打印机芯片（ 3D打印机芯片->） 
+[Item|item_rm_screw_set_name] 组->（已放置） 
+[Item|item_rm_wire_set_name] 组->（已放置） 
+[Mechanic|mech_gutterflow_press_tooltip_rate] mL->毫升 kcal->千卡 
+[Mechanic|mech_gutterflow_press_tooltip_last_night] kcal->千卡 
+
+基于本模组的翻译修改/Modified Translations (Within this Mod): 
+Removed: [Dialogue|dialog_lun_duty_blackinjector_no2] -> 就算是，我也买不起这玩意儿。
+[Dialogue|dialog_lun_inspect_arrest_sec_2] 派->配 -工作 +工作 
+Removed: [Dialogue|dialog_eleanor_intro_2] -> 真“可爱”。也许对你们这些没见过市面的人，这种地方就够用了吧。
+Removed: [Dialogue|dialog_nellis1_7] -> 这小破空间站的维护就是我全权负责的。
+Removed: [Dialogue|dialog_nellis2_3] -> 我刚在下面弄完维生系统的重大检修
+Removed: [Dialogue|dialog_sec_wanted_intro_12] -> 祝你当班平安。
+Removed: [Dialogue|dialog_sec_wanted_intro2_8] -> 祝你当班平安。
+Removed: [Dialogue|dialog_util_after_sell] -> 还有别的吗？
+Removed: [Dialogue|dialog_wanted8_return_3] -> 我都跟你说了不是我，你还是举报了我！
+Removed: [Dialogue|dialog_wanted8_return_4] -> 我就是想来买点食品。
+[Dialogue|dialog_wanted2_warning_2] 找->弄 
+Removed: [Dialogue|dialog_wanted2_arrest_client] -> 没人能一直关着我。不会很久的。等我出来，我就来拿你的肉。
+Removed: [Dialogue|dialog_sawyer_butcher_4] -> 等你准备好了，随时可以在<b>夜间服务</b>终端付款。
+Removed: [Dialogue|dialog_wanted1_return_2] -> 我弄到了一些治安部的“多余”装备。
+Removed: [Dialogue|dialog_lou_box_drop_2] -> 你真该看看自己当时的脸色！<i>咯咯笑</i>
+Removed: [Dialogue|dialog_lou_box_peeked_1] -> 有人偷偷打开我箱子看过了吧？
+Removed: [Dialogue|dialog_loan_shark_collect_player_payoff] -> [还清贷款（{0}信用点）]
+[Item|item_printer_chip_small_bottle_name] +号 
+Removed: [Item|item_sign_out_of_stock_name] -> 售罄灯牌
+[Item|item_sign_out_of_stock_desc] 某些->部分 会忽略->不受 +影响 
+Removed: [Item|item_makeshift_reactor_desc_points] -> 完好度高于{0}时，可为店铺供电。每晚都会损失完好度，降至0时会爆炸。废金属可恢复{1}点完好度。垃圾可恢复{2}点完好度，但会使完好度上限降低{3}点。使用普通电子元件可以获得1点升级点数：激活后可用于升级。每晚获得储能，会优先为电流转换器供电。使用能量电池可以提升储能上限。
+Removed: [MainMenu|beta_notice_title] -> Beta测试分支
+[MainMenu|beta_notice_body] 正在游玩本游戏->当前使用 Beta->是 本之一->分支 +可能尚未翻译，已有 +也 会缺失，或者由非正式译文代替->尚未定稿 +本模组提供的临时译文和官方无关，正式版上线后译文、名词都可能发生改动，请以正式版为准。 
+Removed: [Mechanic|handler_btn_cancel] -> 取消进程
+[Mechanic|mech_machine_cancel_confirm] -你 你想->要 +此机器的 
+[Mechanic|mech_printer_cancel_confirm] -你 你想->要 +此机器的 使用->已消耗 -将 被归->退 
+Removed: [Mechanic|mech_reactor_points] -> 升级点数：{0}
+Removed: [Mechanic|mech_reactor_unlock_rule] -> 与其连接的节点完全升级后，下一个节点即可解锁。
+Removed: [Mechanic|mech_reactor_node_integrity] -> 完整度{0}
+Removed: [Mechanic|mech_reactor_node_integrity_desc] -> 每升一级，每晚损耗的完整度将减少{0}点。
+[Mechanic|mech_reactor_node_charge_desc] 源->量 
+Removed: [Mechanic|mech_reactor_node_junk_desc] -> 每升一级，使用垃圾修复所降低的完整度上限将减少{0}点。
+Removed: [Mechanic|mech_reactor_tooltip_junk_loss] -> 使用垃圾修复所损耗的完整度上限：{0}
+Removed: [Mechanic|mech_reactor_node_power] -> 工业能源
+Removed: [Mechanic|mech_reactor_node_power_desc] -> 充能器和能量阵列的充能速度将提高{0}%。
+Removed: [Mechanic|mech_reactor_node_generation] -> 发电{0}
+[Mechanic|mech_reactor_node_generation_desc] -获得 能将->电 减->量提高 
+[Mechanic|mech_reactor_tooltip_energy] 能->电量 
+[Mechanic|mech_reactor_tooltip_generation] -获得 能->电增量 
+[Mechanic|mech_nightlog_burglary_grace_over] 窃->盗 
+Removed: [Mechanic|mech_power_disposable] -> 一次性：无法充电
+Removed: [UI|book_water_s5_a3_body] -> 拾荒者通常穷困潦倒，没有条件随身携带水质检测试剂盒。
+有些下层区公民和拾荒者不会购买纯水。
+游客和上层区公民往往缺乏防备心，不会去检测他们买来的水纯不纯。
+但要求购买大量水的顾客通常都会随身携带水质检测试剂盒。
+Removed: [UI|ui_mods_enable_refused_capability] -> {0}声明模组已经无法使用的功能：
+{1}
+
+模组作者需要更新该模组。详情请使用控制台查看（mod-scan）
+Removed: [UI|ui_mods_issue_deprecated_capability] -> 使用下个游戏版本会停用的功能（{0}）。模组作者需要更新该模组。
+Removed: [UI|ui_mods_cap_threads] -> 持续在后台运行，无论是否在游戏内停用该模组
+Removed: [UI|ui_mods_cap_window] -> 在你的显示器上移动游戏窗口，或更变游戏窗口大小
+Removed: [UI|ui_mods_note_stopped_console] -> 模组试图通过代码在控制台执行开发者命令。此行为是被绝对禁止的
+Removed: [UI|ui_nego_row_pinned] -> 固定
+Removed: [UI|ui_nego_pinned] -> 被固定的物品不会被出售。解除固定以查看报价。
+Removed: [UI|ui_out_of_stock_sign_none] -> 你的店铺暂时没有吸引任何退休商人。
+Removed: [UI|ui_out_of_stock_sign_visits] -> 来访：{0}
+Removed: [UI|ui_out_of_stock_sign_scav_general] -> 拾荒者
+Removed: [UI|ui_out_of_stock_sign_barter] -> 以物议物者
+Removed: [UI|ui_out_of_stock_sign_inspectable_seller] -> 可检查商品卖家
+Removed: [UI|ui_out_of_stock_sign_visits_random] -> 来访：随机
+Removed: [UI|ui_out_of_stock_sign_food_buyers] -> 食物买家
+Removed: [UI|ui_out_of_stock_sign_weapon_buyers] -> 武器买家
+Removed: [UI|ui_out_of_stock_sign_household_buyers] -> 日用品买家
+Removed: [UI|ui_out_of_stock_sign_section_merchants] -> 退休商人：
+Removed: [UI|ui_out_of_stock_sign_section_buyers] -> 买家：
+Removed: [UI|ui_out_of_stock_sign_section_sellers] -> 卖家：
+Removed: [UI|ui_out_of_stock_sign_section_special] -> 特殊：
+Removed: [UI|ui_out_of_stock_sign_bulk_food_seller] -> 食物拾荒者
+Removed: [UI|ui_out_of_stock_sign_water_sellers] -> 水卖家
+Removed: [UI|ui_out_of_stock_sign_material_sellers] -> 材料卖家
+Removed: [UI|ui_out_of_stock_sign_medical_sellers] -> 医疗品卖家
+Removed: [UI|ui_mods_prompt_uploader_checking] -> 正在检查上传该模组的Steam账号……
+Removed: [UI|ui_mods_prompt_uploader_private] -> 上传该模组的Steam账号为私密账号
+Removed: [UI|ui_mods_prompt_uploader_created] -> 上传该模组的Steam账号创立于{0}（{1}）
+Removed: [UI|ui_mods_prompt_uploader_unknown] -> 无法检查上传该模组的Steam账号
+Removed: [UI|ui_mods_prompt_ago_today] -> 今天
+Removed: [UI|ui_out_of_stock_sign_section_items] -> 可检查商品：

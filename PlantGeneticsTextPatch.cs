@@ -17,14 +17,17 @@ namespace ProbablyBetterSC
                 ProbablyBetterSC.Log.Error("Custom localization table not ready yet");
             }
 
-            string[] cropNamesList = cropNames.Split(", ");
-
-            for (int i = 0; i < cropNamesList.Length; i++)
+            if (ProbablyBetterSC.isSC)
             {
-                cropNamesList[i] = ProbablyBetterSC.TranslateCustom(cropNamesList[i]);
-            }
+                string[] cropNamesList = cropNames.Split(", ");
 
-            cropNames = string.Join("、", cropNamesList);
+                for (int i = 0; i < cropNamesList.Length; i++)
+                {
+                    cropNamesList[i] = ProbablyBetterSC.TranslateCustom(cropNamesList[i]);
+                }
+
+                cropNames = string.Join("、", cropNamesList);
+            }
         }
     }
 }

@@ -14,24 +14,16 @@ namespace ProbablyBetterSC
         {
             if (!ProbablyBetterSC.IsReady)
             {
-                ProbablyBetterSC.Log.Error("Custom localization table not ready yet");
+                ProbablyBetterSC.Log.Warning("Get: Custom localization table not ready yet");
                 return true;
             }
 
-            if (LocHelper.GetCurrentLocaleCode() == "zh" && ProbablyBetterSC.translations.ContainsKey(table))
+            if (ProbablyBetterSC.isSC
+                && ProbablyBetterSC.translations.TryGetValue(table, out var translationTable)
+                && translationTable.TryGetValue(key, out var text))
             {
-                Dictionary<string, string> translationTable = ProbablyBetterSC.translations[table];
-                if (translationTable.ContainsKey(key))
-                {
-                    string text = translationTable[key];
-                    ProbablyBetterSC.Log.Log("Replaced [" + table + "|" + key + "] with [" + text + "]");
-                    if (arguments != null)
-                    {
-                        text = string.Format(text, arguments);
-                    }
-                    __result = text;
-                    return false;
-                }
+                __result = arguments != null ? string.Format(text, arguments) : text;
+                return false;
             }
 
             return true;
@@ -43,24 +35,16 @@ namespace ProbablyBetterSC
         {
             if (!ProbablyBetterSC.IsReady)
             {
-                ProbablyBetterSC.Log.Error("Custom localization table not ready yet");
+                ProbablyBetterSC.Log.Warning("GetLocalizedOrDefault: Custom localization table not ready yet");
                 return true;
             }
 
-            if (LocHelper.GetCurrentLocaleCode() == "zh" && ProbablyBetterSC.translations.ContainsKey(table))
+            if (ProbablyBetterSC.isSC
+                && ProbablyBetterSC.translations.TryGetValue(table, out var translationTable)
+                && translationTable.TryGetValue(key, out var text))
             {
-                Dictionary<string, string> translationTable = ProbablyBetterSC.translations[table];
-                if (translationTable.ContainsKey(key))
-                {
-                    string text = translationTable[key];
-                    ProbablyBetterSC.Log.Log("Replaced [" + table + "|" + key + "] with [" + text + "]");
-                    if (arguments != null)
-                    {
-                        text = string.Format(text, arguments);
-                    }
-                    __result = text;
-                    return false;
-                }
+                __result = arguments != null ? string.Format(text, arguments) : text;
+                return false;
             }
 
             return true;
@@ -72,18 +56,16 @@ namespace ProbablyBetterSC
         {
             if (!ProbablyBetterSC.IsReady)
             {
-                ProbablyBetterSC.Log.Error("Custom localization table not ready yet");
+                ProbablyBetterSC.Log.Warning("HasEntry: Custom localization table not ready yet");
                 return true;
             }
 
-            if (LocHelper.GetCurrentLocaleCode() == "zh" && ProbablyBetterSC.translations.ContainsKey(table))
+            if (ProbablyBetterSC.isSC
+                && ProbablyBetterSC.translations.TryGetValue(table, out var translationTable)
+                && translationTable.TryGetValue(key, out var text))
             {
-                Dictionary<string, string> translationTable = ProbablyBetterSC.translations[table];
-                if (translationTable.ContainsKey(key))
-                {
-                    __result = true;
-                    return false;
-                }
+                __result = true;
+                return false;
             }
 
             return true;

@@ -4,6 +4,8 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
+using UnityEngine.Localization;
+using UnityEngine.Localization.Settings;
 
 namespace ProbablyBetterSC
 {
@@ -12,6 +14,7 @@ namespace ProbablyBetterSC
         public static ModLog Log;
         public static Dictionary<string, Dictionary<string, string>> translations;
         public static bool IsReady { get; private set; }
+        public static bool isSC { get; private set; }
 
         public void Init(ModManifest manifest)
         {
@@ -21,10 +24,13 @@ namespace ProbablyBetterSC
         public void OnEnable()
         {
             ModHook.OnModAssetsLoaded += OnAssetsLoaded;
+            LocalizationSettings.SelectedLocaleChanged += OnLocaleChanged;
         }
 
         public void OnDisable()
         {
+            ModHook.OnModAssetsLoaded -= OnAssetsLoaded;
+            LocalizationSettings.SelectedLocaleChanged -= OnLocaleChanged;
         }
 
         //public static void LoadTranslationsIfNotLoaded()
@@ -78,6 +84,7 @@ namespace ProbablyBetterSC
                 }
 
                 IsReady = true;
+                isSC = ModHelper.GetCurrentLocale().Identifier.Code == "zh";
                 Log.Log($"Translations initialized.");
             }
             catch (Exception ex)
@@ -87,15 +94,34 @@ namespace ProbablyBetterSC
                 translations = new Dictionary<string, Dictionary<string, string>>();
 
                 IsReady = true;
+                isSC = ModHelper.GetCurrentLocale().Identifier.Code == "zh";
+            }
+        }
+
+        private void OnLocaleChanged(Locale newLocale)
+        {
+            if (newLocale.Identifier.Code == "zh")
+            {
+                isSC = true;
+            }
+            else
+            {
+                isSC = false;
             }
         }
 
         public static string TranslateCustom(string text)
         {
-            if (translations.ContainsKey("ProbablyBetterSC")) {
-                if (translations["ProbablyBetterSC"].ContainsKey(text))
-                {
-                    return translations["ProbablyBetterSC"][text];
+            if (!IsReady)
+            {
+                Log.Warning("TranslateCustom: Custom localization table not ready yet");
+                return text;
+            }
+
+            if (IsReady) {
+                if (translations.TryGetValue("ProbablyBetterSC", out var translationTable)
+                    && translationTable.TryGetValue(text, out var translated)) {
+                    return translated;
                 }
             }
 

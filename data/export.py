@@ -7,7 +7,7 @@ CSV_FOLDER = "data/csv"
 OLD_FILE = "data/translations_old.json"
 OUTPUT_FILE = "data/translations.json"
 OUTPUT_FILE2 = "c:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Mods\\ProbablyBetterSC\\data\\translations.json"
-LOG_FILE = "data/changelogs/1.0.0.16.2.txt"
+LOG_FILE = "data/changelogs/1.0.1.5.0txt"
 
 with open(OLD_FILE, "r", encoding="utf-8") as file:
     old_dump = json.load(file)
@@ -77,6 +77,8 @@ for filename in os.listdir(CSV_FOLDER):
 
             # Skip empty keys or translations
             if not m_key or not zh_new:
+                if table_name in old_dump and m_key in old_dump[table_name]:
+                    modified_last_ver += f"Removed: [{table_name}|{m_key}] -> {old_dump[table_name][m_key]}\n"
                 continue
 
             result[table_name][m_key] = zh_new
