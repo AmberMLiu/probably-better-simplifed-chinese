@@ -197,7 +197,9 @@
   },
   "MainMenu": {
     "mods": "改装件（模组）",
-    "beta_notice_body": "你当前使用的是测试版分支。部分文本可能尚未翻译，已有的译文也可能尚未定稿。\n注：简体中文的临时译文由《也许更好的简中》模组提供，感谢你使用本模组！本模组提供的临时译文和官方无关，正式版上线后译文、名词都可能发生改动，请以正式版为准。"
+    "beta_notice_body": "你当前使用的是测试版分支。部分文本可能尚未翻译，已有的译文也可能尚未定稿。\n注：简体中文的临时译文由《也许更好的简中》模组提供，感谢你使用本模组！本模组提供的临时译文和游戏作者无关，正式版上线后译文、名词都可能发生改动，请以正式版为准。",
+    "option_autosave_minutes": "自动保存间隔",
+    "option_autosave_minutes_value": "{0}分钟"
   },
   "Mechanic": {
     "mech_dna_disk_name_uses": "{0}×{1}",
@@ -217,7 +219,8 @@
     "mech_nightlog_reactor_converter_supply": "你的反应堆为电流转换器提供了{0}千焦能量。",
     "mech_nightlog_burglary_grace_over": "盗贼最后一次放过了你的店铺：保护期已结束。",
     "mech_gutterflow_press_tooltip_rate": "污泥压粒机：每去除1毫升有机废物，可制成{0}千卡的污泥饲料粒",
-    "mech_gutterflow_press_tooltip_last_night": "压制的饲料粒（昨夜）：{0}千卡"
+    "mech_gutterflow_press_tooltip_last_night": "压制的饲料粒（昨夜）：{0}千卡",
+    "mech_packing_tool_tooltip_works_as": "也可作为{0}使用"
   },
   "NetworkUpgrade": {},
   "NewGame": {
@@ -248,6 +251,12 @@
   "Tutorial": {},
   "UI": {
     "lottery_match2": "中2个号码",
-    "ui_out_of_stock_sign_section_items_tooltip": "被禁用的物品不会再被随机卖家出售。只出售该物品的卖家将不会再出现。"
+    "ui_out_of_stock_sign_section_items_tooltip": "被禁用的物品不会再被随机卖家出售。只出售该物品的卖家将不会再出现。",
+    "ui_mods_note_build_refused": "此模组适配当前游戏版本的构建未通过模组扫描检查",
+    "ui_mods_note_build_undeclared": "此模组适配当前游戏版本的构建使用了未声明的权限：{0}",
+    "ui_mods_note_build_new_capabilities": "此模组适配当前游戏版本的构建请求了新增的权限：{0}",
+    "ui_mods_build_version": "当前模组版本：适用于{0}及以上版本",
+    "ui_mods_build_default": "当前模组版本：默认，另有适用于{0}的版本",
+    "ui_tooltip_autosave_minutes_info": "自动保存仅会在队伍里没有剩余顾客时尝试保存游戏"
   }
 }

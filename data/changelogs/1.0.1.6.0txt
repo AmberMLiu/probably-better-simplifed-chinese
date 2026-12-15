@@ -1,0 +1,15 @@
+新增翻译/Added Translations: 
+[MainMenu|option_autosave_minutes] 自动保存间隔
+[MainMenu|option_autosave_minutes_value] {0}分钟
+[Mechanic|mech_packing_tool_tooltip_works_as] 也可作为{0}使用
+[UI|ui_mods_note_build_refused] 此模组适配当前游戏版本的构建未通过模组扫描检查
+[UI|ui_mods_note_build_undeclared] 此模组适配当前游戏版本的构建使用了未声明的权限：{0}
+[UI|ui_mods_note_build_new_capabilities] 此模组适配当前游戏版本的构建请求了新增的权限：{0}
+[UI|ui_mods_build_version] 当前模组版本：适用于{0}及以上版本
+[UI|ui_mods_build_default] 当前模组版本：默认，另有适用于{0}的版本
+[UI|ui_tooltip_autosave_minutes_info] 自动保存仅会在队伍里没有剩余顾客时尝试保存游戏
+
+翻译修改/Modified Translations: 
+
+基于本模组的翻译修改/Modified Translations (Within this Mod): 
+[MainMenu|beta_notice_body] 官方->游戏作者 

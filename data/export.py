@@ -7,7 +7,7 @@ CSV_FOLDER = "data/csv"
 OLD_FILE = "data/translations_old.json"
 OUTPUT_FILE = "data/translations.json"
 OUTPUT_FILE2 = "c:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Mods\\ProbablyBetterSC\\data\\translations.json"
-LOG_FILE = "data/changelogs/1.0.1.5.0txt"
+LOG_FILE = "data/changelogs/1.0.1.6.0txt"
 
 with open(OLD_FILE, "r", encoding="utf-8") as file:
     old_dump = json.load(file)
