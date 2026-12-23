@@ -40,8 +40,8 @@ for tableName in js:
             modified = False
             i = existing_entries.index(m_key)
             entry = existing_rows[i]
-            old_en = en
-            old_zh = zh
+            old_en = entry[1]
+            old_zh = entry[2]
             old_zh_new = entry[3]
 
             if entry[1] != en:

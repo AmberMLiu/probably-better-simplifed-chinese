@@ -1,8 +1,5 @@
 {
-  "ClientName": {
-    "name_georgio_santa": "圣诞老人",
-    "corpo_name_armada": "阿玛达"
-  },
+  "ClientName": {},
   "Dialogue": {
     "dialog_georgio_intro_4": "你运气不错，乔治奥给你带来了他最近淘到的好东西。",
     "dialog_georgio2_2": "我弄到了百分百保真的诲明微香烟，",
@@ -136,17 +133,7 @@
     "sec_shoot_wanted_3": "不过没人会为一个危险罪犯感到良心不安。我们会按抓捕记录。你会得到赏金的。",
     "dialog_wanted2_shot_1": "呃啊！你会为此付出代价的",
     "dialog_lou_operative_fail_4": "日后，治安部会密切关注这家店。以防万一。",
-    "dialog_gun_order_item_reward_pick": "就是它了。我的货你随便挑，总价别超过{0}信用点就行。",
-    "dialog_georgio_santa_1": "Ho! Ho! Ho! 你近来如何啊，朋友？",
-    "dialog_georgio_santa_2": "是我，圣诞老人！",
-    "dialog_georgio_santa_player_1": "乔治奥？",
-    "dialog_georgio_santa_3": "乔治奥是谁？我只是圣诞老人。",
-    "dialog_georgio_santa_4": "圣诞快乐，我的朋友！",
-    "dialog_georgio_santa_5": "你有什么东西可以捐赠给给下层区那些穷苦朋友吗？",
-    "dialog_georgio_santa_6": "给点食物、药品或日用品就好。",
-    "dialog_georgio_santa_7": "作为交换，圣诞老人会送你礼物！",
-    "dialog_georgio_santa_choice_done": "[结束捐赠]",
-    "dialog_georgio_santa_done": "Ho ho ho，礼物给你！"
+    "dialog_gun_order_item_reward_pick": "就是它了。我的货你随便挑，总价别超过{0}信用点就行。"
   },
   "Hint": {},
   "Interactable": {
@@ -206,33 +193,11 @@
     "item_printer_chip_decker_smg_frame_name": "3D打印机芯片（Decker重型冲锋枪框架）",
     "item_rm_screw_set_name": "螺丝（已放置）",
     "item_rm_wire_set_name": "线缆（已放置）",
-    "item_poster_nutrifruit_name": "营养果海报",
-    "item_poster_nutrifruit_damaged_name": "营养果海报（受损）",
-    "item_poster_xmas_name": "圣诞海报",
-    "item_gift_small_name": "礼物（小）",
-    "item_gift_name": "礼物",
-    "item_gift_huge_name": "礼物（超大）",
-    "item_gift_large_name": "礼物（大）",
-    "item_armor_titan10_name": "X系列榍石护甲板",
-    "item_armor_titan10_desc": "共和国的最新型标准护甲。和旧款相比，该护甲防护力较弱，但更加耐用，且生产成本更低。",
-    "item_armor_titan10l_name": "X系列榍石护甲板（轻型）",
-    "item_armor_titan10l_desc": "X系列护甲的轻型型号，轻量且灵活。主要配发给驻守低风险地区的治安人员及士兵。深受共和国远程侦察巡逻部队的青睐。",
-    "item_armor_titan10h_name": "X系列榍石护甲板（重型）",
-    "item_armor_titan10h_desc": "X系列护甲的重型型号。坚固且耐用的设计使得此护甲可以在艰苦的长线作战中提供卓越的防护性能。但该护甲过沉，长时间穿戴可能会使人疲惫不堪。",
-    "item_armor_titan10s_name": "X系列榍石护甲板（特型）",
-    "item_armor_titan10s_desc": "X系列护甲的稀有型号。仅少量配发给共和国的特种部队。此型号在不牺牲灵活度的前提下仍可提供卓越的防护性能，这也使得该型号的护甲成产成本及高。该护甲上没有任何共和国标识。",
-    "item_armor_titan9_name": "IX系列榍石护甲板",
-    "item_armor_titan9_desc": "较旧的榍石护甲系列。和最新的X系列相比，该护甲防护力更佳，但耐用性较差。比起新款，此型号更受共和国的老兵青睐。",
-    "item_armor_vest_edc_name": "阿曼达EDC防弹背心",
-    "item_armor_vest_edc_desc": "可加装一块护甲板的携板背心。即便不加装护甲板，这款背心仍可提供一定的保护。",
-    "item_armor_vest_edc_flavor": "共和国各地治安部警官的标准装备。EDC在舒适度和防护性之间达成了良好平衡，使得治安部警官和宪兵得以保留追捕逃犯所需的灵动性，同时也能抵御手枪射出的弹药。此型号已经使用多年。",
     "item_poster_desc": "用于装饰店铺墙壁的海报。双击可悬挂此海报。"
   },
   "MainMenu": {
     "mods": "改装件（模组）",
     "beta_notice_body": "你当前使用的是测试版分支。部分文本可能尚未翻译，已有的译文也可能尚未定稿。\n注：简体中文的临时译文由《也许更好的简中》模组提供，感谢你使用本模组！本模组提供的临时译文和游戏作者无关，正式版上线后译文、名词都可能发生改动，请以正式版为准。",
-    "option_autosave_minutes": "自动保存间隔",
-    "option_autosave_minutes_value": "{0}分钟",
     "option_autosave_enabled": "开启自动保存",
     "option_key_save_game": "保存游戏"
   },
@@ -254,13 +219,9 @@
     "mech_nightlog_reactor_converter_supply": "你的反应堆为电流转换器提供了{0}千焦能量。",
     "mech_nightlog_burglary_grace_over": "盗贼最后一次放过了你的店铺：保护期已结束。",
     "mech_gutterflow_press_tooltip_rate": "污泥压粒机：每去除1毫升有机废物，可制成{0}千卡的污泥饲料粒",
-    "mech_gutterflow_press_tooltip_last_night": "压制的饲料粒（昨夜）：{0}千卡",
-    "mech_packing_tool_tooltip_works_as": "也可作为{0}使用"
+    "mech_gutterflow_press_tooltip_last_night": "压制的饲料粒（昨夜）：{0}千卡"
   },
-  "NetworkUpgrade": {
-    "network_XMAS_DECORATION_title": "圣诞装饰",
-    "network_XMAS_DECORATION_desc": "王尔德会请工匠在店里安装富有圣诞氛围的装饰。装饰可在日历页面更改。"
-  },
+  "NetworkUpgrade": {},
   "NewGame": {
     "water_merchant_gear2": "额外设备（储水容器）"
   },
@@ -289,16 +250,6 @@
   "Tutorial": {},
   "UI": {
     "ui_out_of_stock_sign_section_items_tooltip": "被禁用的物品不会再被随机卖家出售。只出售该物品的卖家将不会再出现。",
-    "ui_mods_note_build_refused": "此模组适配当前游戏版本的构建未通过模组扫描检查",
-    "ui_mods_note_build_undeclared": "此模组适配当前游戏版本的构建使用了未声明的权限：{0}",
-    "ui_mods_note_build_new_capabilities": "此模组适配当前游戏版本的构建请求了新增的权限：{0}",
-    "ui_mods_build_version": "当前模组版本：适用于{0}及以上版本",
-    "ui_mods_build_default": "当前模组版本：默认，另有适用于{0}的版本",
-    "ui_tooltip_autosave_minutes_info": "自动保存仅会在队伍里没有剩余顾客时尝试保存游戏",
-    "network_ui_tab_Decoration": "装饰",
-    "esc_save_game": "保存游戏",
-    "esc_save_game_tooltip": "手动保存仅在当前场景为柜台，且队伍里没有剩余顾客时可以使用。",
-    "esc_leave_unsaved_confirm": "最近一次存档保存于{0}分钟前。你确定现在要退出吗？",
     "ui_mods_capabilities_required": "其依赖项所需的模组权限：{0}",
     "ui_nego_donated": "已捐赠",
     "ui_decoration_slot_door": "门",
