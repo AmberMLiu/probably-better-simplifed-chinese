@@ -1,7 +1,7 @@
 {
   "ClientName": {
     "name_georgio_santa": "圣诞老人",
-    "corpo_name_armada": "阿曼达"
+    "corpo_name_armada": "阿玛达"
   },
   "Dialogue": {
     "dialog_georgio_intro_4": "你运气不错，乔治奥给你带来了他最近淘到的好东西。",
@@ -143,8 +143,8 @@
     "dialog_georgio_santa_3": "乔治奥是谁？我只是圣诞老人。",
     "dialog_georgio_santa_4": "圣诞快乐，我的朋友！",
     "dialog_georgio_santa_5": "你有什么东西可以捐赠给给下层区那些穷苦朋友吗？",
-    "dialog_georgio_santa_6": "什么食物、药品或日用品都好。",
-    "dialog_georgio_santa_7": "作为交换，圣诞老人会送你一个礼物！",
+    "dialog_georgio_santa_6": "给点食物、药品或日用品就好。",
+    "dialog_georgio_santa_7": "作为交换，圣诞老人会送你礼物！",
     "dialog_georgio_santa_choice_done": "[结束捐赠]",
     "dialog_georgio_santa_done": "Ho ho ho，礼物给你！"
   },
@@ -288,7 +288,6 @@
   "RepPerkTable": {},
   "Tutorial": {},
   "UI": {
-    "lottery_match2": "中2个号码",
     "ui_out_of_stock_sign_section_items_tooltip": "被禁用的物品不会再被随机卖家出售。只出售该物品的卖家将不会再出现。",
     "ui_mods_note_build_refused": "此模组适配当前游戏版本的构建未通过模组扫描检查",
     "ui_mods_note_build_undeclared": "此模组适配当前游戏版本的构建使用了未声明的权限：{0}",

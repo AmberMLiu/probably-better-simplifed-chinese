@@ -1,8 +1,8 @@
 # 模组版本
 
-当前模组版本为1.0.0.16.2，对应游戏版本1.0.0.16（open-beta分支）
+当前模组版本为1.0.2.1.1，对应游戏版本1.0.2.1（open-beta分支）
 
-The current version of the mod is 1.0.0.16.2, which is intended for the game version 1.0.0.16 (open-beta branch)
+The current version of the mod is 1.0.2.1.1, which is intended for the game version 1.0.2.1 (open-beta branch)
 
 # 模组下载 / Get the mod
 

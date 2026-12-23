@@ -9,3 +9,5 @@
 /data/last_modded_csv/*
 /data/dump.json
 /data/translations_old.json
+
+/.vs/

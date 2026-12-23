@@ -14,7 +14,7 @@ namespace ProbablyBetterSC
         {
             if (!ProbablyBetterSC.IsReady)
             {
-                ProbablyBetterSC.Log.Warning("Get: Custom localization table not ready yet");
+                //ProbablyBetterSC.Log.Warning("Get: Custom localization table not ready yet");
                 return true;
             }
 
@@ -22,8 +22,17 @@ namespace ProbablyBetterSC
                 && ProbablyBetterSC.translations.TryGetValue(table, out var translationTable)
                 && translationTable.TryGetValue(key, out var text))
             {
-                __result = arguments != null ? string.Format(text, arguments) : text;
-                return false;
+                try
+                {
+                    __result = arguments != null ? string.Format(text, arguments) : text;
+                    return false;
+                }
+                catch (FormatException ex)
+                {
+                    ProbablyBetterSC.Log.Error($"Translation formatting failed: Table={table}, Key={key}, Text={text}, Error={ex}");
+
+                    return true;
+                }
             }
 
             return true;
@@ -35,7 +44,7 @@ namespace ProbablyBetterSC
         {
             if (!ProbablyBetterSC.IsReady)
             {
-                ProbablyBetterSC.Log.Warning("GetLocalizedOrDefault: Custom localization table not ready yet");
+                //ProbablyBetterSC.Log.Warning("GetLocalizedOrDefault: Custom localization table not ready yet");
                 return true;
             }
 
@@ -43,8 +52,17 @@ namespace ProbablyBetterSC
                 && ProbablyBetterSC.translations.TryGetValue(table, out var translationTable)
                 && translationTable.TryGetValue(key, out var text))
             {
-                __result = arguments != null ? string.Format(text, arguments) : text;
-                return false;
+                try
+                {
+                    __result = arguments != null ? string.Format(text, arguments) : text;
+                    return false;
+                }
+                catch (FormatException ex)
+                {
+                    ProbablyBetterSC.Log.Error($"Translation formatting failed: Table={table}, Key={key}, Text={text}, Error={ex}");
+
+                    return true;
+                }
             }
 
             return true;
@@ -56,7 +74,7 @@ namespace ProbablyBetterSC
         {
             if (!ProbablyBetterSC.IsReady)
             {
-                ProbablyBetterSC.Log.Warning("HasEntry: Custom localization table not ready yet");
+                //ProbablyBetterSC.Log.Warning("HasEntry: Custom localization table not ready yet");
                 return true;
             }
 

@@ -93,7 +93,6 @@ namespace ProbablyBetterSC
 
                 translations = new Dictionary<string, Dictionary<string, string>>();
 
-                IsReady = true;
                 isSC = ModHelper.GetCurrentLocale().Identifier.Code == "zh";
             }
         }
@@ -114,7 +113,7 @@ namespace ProbablyBetterSC
         {
             if (!IsReady)
             {
-                Log.Warning("TranslateCustom: Custom localization table not ready yet");
+                //Log.Warning("TranslateCustom: Custom localization table not ready yet");
                 return text;
             }
 

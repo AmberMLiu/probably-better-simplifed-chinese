@@ -14,7 +14,8 @@ namespace ProbablyBetterSC
         {
             if (!ProbablyBetterSC.IsReady)
             {
-                ProbablyBetterSC.Log.Error("Custom localization table not ready yet");
+                //ProbablyBetterSC.Log.Error("Custom localization table not ready yet");
+                return;
             }
 
             if (ProbablyBetterSC.isSC)

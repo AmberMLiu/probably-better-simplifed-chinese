@@ -1,0 +1,9 @@
+新增翻译/Added Translations: 
+
+翻译修改/Modified Translations: 
+
+基于本模组的翻译修改/Modified Translations (Within this Mod): 
+[ClientName|corpo_name_armada] 曼->玛 
+[Dialogue|dialog_georgio_santa_6] 什么->给点 都->就 
+[Dialogue|dialog_georgio_santa_7] -一个 
+Removed: [UI|lottery_match2] -> 中2个号码
