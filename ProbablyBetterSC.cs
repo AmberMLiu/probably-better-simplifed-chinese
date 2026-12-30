@@ -65,7 +65,9 @@ namespace ProbablyBetterSC
 
             try
             {
-                string json = ModHelper.ReadModFileText("probably_better_sc", "data/translations.json");
+                string json = ModHelper.ReadModFileText("probably_better_sc", "beta-branch/data/translations.json");
+                //string json = ModHelper.ReadModFileText("probably_better_sc", "default-branch/data/translations.json");
+                //string json = ModHelper.ReadModFileText("probably_better_sc", "data/translations.json");
 
                 if (string.IsNullOrEmpty(json))
                 {
@@ -117,9 +119,9 @@ namespace ProbablyBetterSC
                 return text;
             }
 
-            if (IsReady) {
+            if (IsReady && isSC) {
                 if (translations.TryGetValue("ProbablyBetterSC", out var translationTable)
-                    && translationTable.TryGetValue(text, out var translated)) {
+                    && translationTable.TryGetValue(text.Trim(), out var translated)) {
                     return translated;
                 }
             }

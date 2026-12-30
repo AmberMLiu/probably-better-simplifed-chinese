@@ -1,0 +1,14 @@
+新增翻译/Added Translations: 
+[ProbablyBetterSC|(Base: {0})] （基础值：{0}）
+[ProbablyBetterSC|Repo Slip] 抵债收条
+[ProbablyBetterSC|Use and activate] 使用并激活
+[ProbablyBetterSC|Cannot activate] 无法激活
+[ProbablyBetterSC|Player] 玩家
+
+翻译修改/Modified Translations: 
+[Dialogue|dialog_loan_shark_collect_repo_1] 如果你->既然 -我们 会收走店铺->拿东西来填 
+[Dialogue|dialog_loan_shark_collect_gameover_1] 如果你->既然 -我们 会收走店铺->拿东西来填 
+
+基于本模组的翻译修改/Modified Translations (Within this Mod): 
+[Item|item_printer_chip_projectile_22_ap_name] -×{0} 
+[Item|item_printer_chip_projectile_10_ap_name] -×{0} 

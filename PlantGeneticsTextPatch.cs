@@ -30,5 +30,21 @@ namespace ProbablyBetterSC
                 cropNames = string.Join("、", cropNamesList);
             }
         }
+
+        [HarmonyPatch("BlockNoEffectOnCrop")]
+        [HarmonyPrefix]
+        public static void TranslateCropName(ref string cropName)
+        {
+            if (!ProbablyBetterSC.IsReady)
+            {
+                //ProbablyBetterSC.Log.Error("Custom localization table not ready yet");
+                return;
+            }
+
+            if (ProbablyBetterSC.isSC)
+            {
+                cropName = ProbablyBetterSC.TranslateCustom(cropName);
+            }
+        }
     }
 }

@@ -3,16 +3,36 @@
   "WorkspaceRootPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\lochelperpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:lochelperpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\probablybettersc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:probablybettersc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\dialogueuimanagerpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:dialogueuimanagerpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\dialoguephoneuimanagerpatch .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:dialoguephoneuimanagerpatch .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\hydroponichelperpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:hydroponichelperpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\plantgeneticstextpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:plantgeneticstextpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\lochelperpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:lochelperpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\playerstorepatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:playerstorepatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\itemselecthandlerpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|solutionrelative:itemselecthandlerpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FEAE917B-1CA1-E7FC-C792-BAFE488CFF5C}|ProbablyBetterSC.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\probably stolen\\modding\\probablybettersc\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
@@ -38,7 +58,111 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DialoguePhoneUIManagerPatch .cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\DialoguePhoneUIManagerPatch .cs",
+              "RelativeDocumentMoniker": "DialoguePhoneUIManagerPatch .cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\DialoguePhoneUIManagerPatch .cs",
+              "RelativeToolTip": "DialoguePhoneUIManagerPatch .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T05:42:16.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlantGeneticsTextPatch.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\PlantGeneticsTextPatch.cs",
+              "RelativeDocumentMoniker": "PlantGeneticsTextPatch.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\PlantGeneticsTextPatch.cs",
+              "RelativeToolTip": "PlantGeneticsTextPatch.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T23:48:12.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProbablyBetterSC.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\ProbablyBetterSC.cs",
+              "RelativeDocumentMoniker": "ProbablyBetterSC.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\ProbablyBetterSC.cs",
+              "RelativeToolTip": "ProbablyBetterSC.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwEMAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T02:37:35.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DialogueUIManagerPatch.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\DialogueUIManagerPatch.cs",
+              "RelativeDocumentMoniker": "DialogueUIManagerPatch.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\DialogueUIManagerPatch.cs",
+              "RelativeToolTip": "DialogueUIManagerPatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T05:36:51.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "HydroponicHelperPatch.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\HydroponicHelperPatch.cs",
+              "RelativeDocumentMoniker": "HydroponicHelperPatch.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\HydroponicHelperPatch.cs",
+              "RelativeToolTip": "HydroponicHelperPatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T15:16:59.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LocHelperPatch.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\LocHelperPatch.cs",
+              "RelativeDocumentMoniker": "LocHelperPatch.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\LocHelperPatch.cs",
+              "RelativeToolTip": "LocHelperPatch.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T02:38:12.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerStorePatch.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\PlayerStorePatch.cs",
+              "RelativeDocumentMoniker": "PlayerStorePatch.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\PlayerStorePatch.cs",
+              "RelativeToolTip": "PlayerStorePatch.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T15:30:53.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ItemSelectHandlerPatch.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\ItemSelectHandlerPatch.cs",
+              "RelativeDocumentMoniker": "ItemSelectHandlerPatch.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\ItemSelectHandlerPatch.cs",
+              "RelativeToolTip": "ItemSelectHandlerPatch.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T19:47:48.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "README.md",
               "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\README.md",
               "RelativeDocumentMoniker": "README.md",
@@ -50,46 +174,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PlantGeneticsTextPatch.cs",
-              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\PlantGeneticsTextPatch.cs",
-              "RelativeDocumentMoniker": "PlantGeneticsTextPatch.cs",
-              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\PlantGeneticsTextPatch.cs",
-              "RelativeToolTip": "PlantGeneticsTextPatch.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T23:48:12.176Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "LocHelperPatch.cs",
-              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\LocHelperPatch.cs",
-              "RelativeDocumentMoniker": "LocHelperPatch.cs",
-              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\LocHelperPatch.cs",
-              "RelativeToolTip": "LocHelperPatch.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFAAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T02:38:12.363Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ProbablyBetterSC.cs",
-              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\ProbablyBetterSC.cs",
-              "RelativeDocumentMoniker": "ProbablyBetterSC.cs",
-              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\ProbablyBetterSC.cs",
-              "RelativeToolTip": "ProbablyBetterSC.cs",
-              "ViewState": "AgIAAGcAAAAAAAAAAAAwwHEAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T02:37:35.883Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "CustomLocTablePostprocessor.cs",
               "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Probably Stolen\\Modding\\ProbablyBetterSC\\CustomLocTablePostprocessor.cs",
               "RelativeDocumentMoniker": "CustomLocTablePostprocessor.cs",
